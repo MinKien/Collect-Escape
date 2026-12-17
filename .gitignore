@@ -1,0 +1,37 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Local builds folder (our submitted build lives in /GameBuild and IS committed)
+/[Bb]uilds/
+*.apk
+*.aab
+
+# IDE / OS files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.userprefs
+.DS_Store
+Thumbs.db
+
+# Unity crash / profiler files
+sysinfo.txt
+*.log
+
+# Build debug folders (not needed to run the game)
+*_BurstDebugInformation_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# AI Game Developer plugin local data
+/.ai-game-dev/
